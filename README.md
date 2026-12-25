@@ -16,6 +16,12 @@ Open <http://127.0.0.1:8000/paper1/> in a browser with WebGL 2. The viewer uses 
 
 Start with Fig. 13(c). Click **Next step** twice and orbit the gripper. Select another case or enter a step and press **Go**. A jump evaluates all intervening operations. Moving backwards starts again at step 0. Use **Fit** after a long motion. The language button switches between English and Chinese.
 
+## Figure poses
+
+Choose **Figure poses** for 90 static views from the article and supplements. The first number identifies the figure. The second counts distinct simulator views in display order within that group, skipping photographs, diagrams and repeated views. The right panel lists highlighted module IDs. **Show all modules** restores parts hidden in a detail view. The tables always refer to the full configuration. The purple cube in Fig. 19 only marks the object location. These snapshots include intermediate joint angles and do not constitute additional motion sequences.
+
+The [fixed experimental version](https://github.com/BeckChiang/F-FRRS-public/tree/908c715e74d7ee124c941fb64a78e9605ef4fbea/paper1) contains the 18 cases below. The figure browser extends that version without changing the motion core or those inputs.
+
 ## Reproduction guide
 
 The names below match the [scene files](paper1/scenes/). A step is one turn group, lock or release. Coordinates use the smallest module edge as one unit. Each connection lists module.face at both ends and the matched and nominal site counts. Module 0 denotes the reference plane. The torso center is the midpoint of modules 1 and 2.

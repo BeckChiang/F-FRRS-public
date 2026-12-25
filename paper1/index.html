@@ -12,18 +12,18 @@ section{display:grid;grid-template-columns:minmax(0,1fr) 310px}aside{padding:20p
 canvas{display:block}#label{position:absolute;left:16px;bottom:10px;pointer-events:none;background:#ffffffde;padding:4px 7px}
 h2{font-size:17px;margin:0 0 8px}#position{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;margin:6px 0}
 input{width:100px}#status{color:#a43911;overflow-wrap:anywhere}pre{font-size:13px;max-height:330px;overflow:auto;color:#254366}details{padding:13px 17px;margin-top:12px}summary{cursor:pointer;font-weight:600}#info{min-height:54px}
-@media(max-width:780px){section{display:block}#view{height:44vh;min-height:280px}aside{border-left:0;border-top:1px solid #d4dfea}main{padding:12px}nav{gap:6px}button{padding:.45em .6em}header b{font-size:19px}}
+@media(max-width:780px){section{display:block}nav select{min-width:100%}#view{height:44vh;min-height:280px}aside{border-left:0;border-top:1px solid #d4dfea}main{padding:12px}nav{gap:6px}button{padding:.45em .6em}header b{font-size:19px}}
 </style>
 <script type="importmap">{"imports":{"three":"../vendor/three.module.js"}}</script>
 <main>
 <header><div><b>F-FRRS　/　<span id="title"></span></b><br><small>FHB20 V5　 ·　1 cell = 20 mm</small></div><button id="lang"></button></header>
 <article>
-<nav><select aria-label="Experiment" id="case"></select><button id="reset"></button><button id="back"></button><button id="next"></button></nav>
+<nav><button id="mode"></button><select aria-label="Experiment" id="case"></select><button id="reset"></button><button id="back"></button><button id="next"></button></nav>
 <section><div id="view"><small id="label"></small></div>
 <aside>
 <small id="step"></small><div id="position"></div>
 <div class="row"><input id="num" type="number" value="0" min="0" aria-label="Step"><button id="go"></button><button id="fit"></button></div>
-<p id="info"></p><button id="reject" hidden></button><p id="status" role="status"></p>
+<label id="allrow" hidden><input style="width:auto" type="checkbox" id="all"> <span id="alltext"></span></label><p id="info"></p><button id="reject" hidden></button><p id="status" role="status"></p>
 <h2 id="counts"></h2><pre id="locks"></pre>
 </aside></section></article>
 <details><summary id="mtitle"></summary><pre id="matrix"></pre></details>
