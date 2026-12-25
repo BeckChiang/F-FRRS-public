@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F-FRRS · Multiscale motion</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#142e4a;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1420px;margin:auto;padding:2.4vw}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:20px}header b{font-size:23px;letter-spacing:-.7px}small{color:#486483}
+nav{padding:14px 16px;border-bottom:1px solid #d4dfea}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #b8cbdb;border-radius:6px;padding:.43em .8em;max-width:100%}
+button,select{cursor:pointer}button:hover{background:#e3eeff}button:disabled{opacity:.43;cursor:default}#next{background:#144b99;color:white}#case{flex:1;min-width:185px}
+article,details{background:white;border:1px solid #d4dfea;border-radius:12px;overflow:hidden}
+section{display:grid;grid-template-columns:minmax(0,1fr) 310px}aside{padding:20px;border-left:1px solid #d4dfea}#view{height:clamp(370px,62vh,760px);position:relative}
+canvas{display:block}#label{position:absolute;left:16px;bottom:10px;pointer-events:none;background:#ffffffde;padding:4px 7px}
+h2{font-size:17px;margin:0 0 8px}#position{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;margin:6px 0}
+input{width:100px}#status{color:#a43911;overflow-wrap:anywhere}pre{font-size:13px;max-height:330px;overflow:auto;color:#254366}details{padding:13px 17px;margin-top:12px}summary{cursor:pointer;font-weight:600}#info{min-height:54px}
+@media(max-width:780px){section{display:block}#view{height:44vh;min-height:280px}aside{border-left:0;border-top:1px solid #d4dfea}main{padding:12px}nav{gap:6px}button{padding:.45em .6em}header b{font-size:19px}}
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.js"}}</script>
+<main>
+<header><div><b>F-FRRS　/　<span id="title"></span></b><br><small>FHB20 V5　 ·　1 cell = 20 mm</small></div><button id="lang"></button></header>
+<article>
+<nav><select aria-label="Experiment" id="case"></select><button id="reset"></button><button id="back"></button><button id="next"></button></nav>
+<section><div id="view"><small id="label"></small></div>
+<aside>
+<small id="step"></small><div id="position"></div>
+<div class="row"><input id="num" type="number" value="0" min="0" aria-label="Step"><button id="go"></button><button id="fit"></button></div>
+<p id="info"></p><button id="reject" hidden></button><p id="status" role="status"></p>
+<h2 id="counts"></h2><pre id="locks"></pre>
+</aside></section></article>
+<details><summary id="mtitle"></summary><pre id="matrix"></pre></details>
+<details><summary id="xyz"></summary><pre id="coords"></pre></details>
+<details id="math"><summary id="arith"></summary><pre id="numbers"></pre></details>
+</main>
+<script type="module" src="viewer.js"></script></html>
+
